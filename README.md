@@ -1,11 +1,11 @@
-# مكتبة soundcloud_lib للغة APL
+# مكتبة sclib للغة APL
 
-مكتبة soundcloud_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sclib`.
+مكتبة sclib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sclib`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل soundcloud_lib
+عمار مكتبة تحميل sclib
 ```
 
 أو من داخل مشروعك:
