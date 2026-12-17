@@ -1,9 +1,9 @@
 {
-  "name": "soundcloud_lib",
+  "name": "sclib",
   "package": "soundcloud-lib",
   "version": "1.0.0",
-  "title": "مكتبة soundcloud_lib للغة APL",
-  "description": "مكتبة soundcloud_lib للغة APL. كلمات عربية للغة APL تلف حزمة sclib.",
+  "title": "مكتبة sclib للغة APL",
+  "description": "مكتبة sclib للغة APL. كلمات عربية للغة APL تلف حزمة sclib.",
   "entry": "soundcloud_lib_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
